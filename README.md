@@ -19,8 +19,8 @@ The objective is to analyze movie data using SQL queries and Python. The project
 4. Export query results into CSV files.
 
 ## Project Structure
-- `sql/` – Contains SQL queries.
-- `python/` – Contains Python scripts.
+- `analysis.sql` – Contains SQL queries.
+- `load_data.py` – Contains Python scripts.
 - `README.md` – Project documentation.
 
 ## How to Run
