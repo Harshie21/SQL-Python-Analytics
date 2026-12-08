@@ -1,4 +1,3 @@
-
 import pandas as pd
 from sqlalchemy import create_engine, URL
 from pathlib import Path
@@ -13,7 +12,7 @@ df = pd.read_csv(file_path)
 url = URL.create(
     drivername="mysql+pymysql",
     username="root",
-    password="Harshi@21",
+    password="",
     host="127.0.0.1",
     port=3306,
     database="P1"
